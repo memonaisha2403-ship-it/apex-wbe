@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Password | Apex Pro Admin</title>
+<link rel="icon" href="../assets/icons/favicon-32.png">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin" data-admin="account">
+<main class="auth-card"><img src="../assets/logo/logo-wordmark.png" alt="Apex Pro Cleaning Services" width="640" height="139"><h1>Change password</h1><p id="account-note">Checking your session…</p>
+<form id="password-form" hidden><div id="current-wrap"><label for="current">Current password</label><input id="current" type="password" autocomplete="current-password"></div>
+<label for="new">New password</label><input id="new" type="password" autocomplete="new-password" required><p class="note">At least 12 characters, with letters and numbers.</p>
+<label for="confirm">Confirm new password</label><input id="confirm" type="password" autocomplete="new-password" required>
+<p class="error" role="alert"></p><button class="btn btn-navy" type="submit">Save new password</button></form>
+<p><a href="dashboard.html" id="back" hidden>Back to dashboard</a></p><p><button type="button" class="linkish" id="signout">Sign out</button></p></main>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="../js/config.js"></script>
+<script src="../js/vendor/supabase.js"></script>
+<script src="../js/supabase.js"></script>
+<script src="../js/admin-auth.js"></script>
+
+</body>
+</html>

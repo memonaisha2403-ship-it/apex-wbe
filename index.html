@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Sign in | Apex Pro Admin</title>
+<link rel="icon" href="../assets/icons/favicon-32.png">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="admin" data-admin="login">
+<main class="auth-card"><img src="../assets/logo/logo-wordmark.png" alt="Apex Pro Cleaning Services" width="640" height="139"><h1>Administrator sign in</h1>
+<p class="setup" hidden></p>
+<form id="login-form"><label for="email">Email</label><input id="email" type="email" autocomplete="username" required>
+<label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required>
+<div data-captcha></div><p class="error" role="alert"></p>
+<button class="btn btn-navy" type="submit">Sign in</button></form>
+<p><button type="button" class="linkish" id="forgot">Forgot password?</button></p><p><a href="../index.html">Back to website</a></p></main>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="../js/config.js"></script>
+<script src="../js/vendor/supabase.js"></script>
+<script src="../js/supabase.js"></script>
+<script src="../js/admin-auth.js"></script>
+
+</body>
+</html>

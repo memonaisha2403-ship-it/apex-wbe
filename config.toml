@@ -1,0 +1,6 @@
+# The form function is public; it validates, rate-limits and authorises inside the code.
+[functions.submit-form]
+verify_jwt = false
+
+[auth]
+enable_signup = false
